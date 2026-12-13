@@ -3672,7 +3672,7 @@ void __fastcall TMainWnd::PrintBtnClick(TObject *Sender)
 
 		int pw = rc.Right - rc.Left;
 		int ph = rc.Bottom - rc.Top;
-		Printer()->Canvas->Font->Height = sqrt(pw * ph)/45;
+		Printer()->Canvas->Font->Height = int(sqrt(double(pw) * ph) / 45);
 
 		rc.Left = (pw/20);
 		rc.Top = (ph/20);
@@ -3805,7 +3805,7 @@ void __fastcall TMainWnd::KC2Click(TObject *Sender)
 	SaveDialog->InitialDir = ResDir;
 	if( SaveDialog->Execute() == TRUE ){
 		SetWaitCursor();
-		FILE *fp = fopen(AnsiString(SaveDialog->FileName).c_str(), "wt");
+		FILE *fp = _wfopen(SaveDialog->FileName.c_str(), L"wt");
 		if( fp != NULL ){
 			exeenv.pCurFile = (CURFILE *)new BYTE[sizeof(CURFILE)*env.pmax];
 			memset(exeenv.pCurFile, 0, sizeof(CURFILE)*env.pmax);

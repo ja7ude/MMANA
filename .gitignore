@@ -1,0 +1,54 @@
+# MMANA (C++Builder 13) .gitignore
+# 2026-12-13 作成
+
+# --- ビルド出力 ---
+Debug_Build/
+Release_Build/
+Win32/
+Win64/
+Win64x/
+
+# --- コンパイラ・リンカ生成物 ---
+*.patch
+*.obj
+*.pch
+*.pchfile
+*.ilc
+*.ild
+*.ilf
+*.ils
+*.tds
+*.map
+*.exp
+*.lib
+*.res
+*.~*
+*.dsk
+*.stat
+
+# --- IDE個人設定・履歴 ---
+*.local
+*.identcache
+*.cbproj.local
+__history/
+__recovery/
+*.drc
+
+# --- 実行時生成ファイル ---
+*.ini.bak
+Test.Txt
+TEST.TXT
+OUTPUT.PTN
+
+# --- OS・共有フォルダ由来 ---
+.DS_Store
+__MACOSX/
+Thumbs.db
+desktop.ini
+
+# 注意:
+# - Mmana.exe は参照用に追跡するならこのまま、不要なら下の行のコメントを外す
+# Mmana.exe
+# - アンテナ定義ファイル（.maa等）はデータなので除外しない
+# - 既に追跡済みのファイルは .gitignore では外れない。
+#   外したい場合は git rm --cached <ファイル> を使う
