@@ -23,5 +23,7 @@ C++ Builder XE4には数種類のバージョンがありますが、一番安�
 JA7UDE
 大庭
 
+2026年12月13日追記
+C++ Builder Community Edition 13 でBuild できるよう、更新しました。
 
 
